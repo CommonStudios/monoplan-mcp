@@ -16,7 +16,7 @@ This repository only holds documentation. The server is hosted by Monoplan, so t
 ## Before you start
 
 - You need a Monoplan account.
-- An administrator turns on **AI agents (MCP)** in Monoplan under **Settings → Integrations → AI agents (MCP)**. It requires the Pro plan (or the Viggo add-on).
+- An administrator turns on **AI agents (MCP)** in Monoplan under **Settings → Integrations → AI agents (MCP)**. Your workspace needs an active, paid [Pro subscription](https://monoplan.io/pricing). A free trial or the Viggo add-on alone does not give access to this connection.
 
 ## Signing in
 
